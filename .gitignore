@@ -1,0 +1,23 @@
+# Log files (may contain sensitive data)
+*.log
+*.txt
+*.evtx
+
+# Alert exports
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Environment/secrets
+.env
+*.env
+
+# IDE files
+.vscode/
+.idea/
